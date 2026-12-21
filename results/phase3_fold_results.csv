@@ -1,0 +1,4 @@
+fold,held_out_run,training_trials,testing_trials,accuracy,balanced_accuracy
+1,4,30,15,0.8,0.8125
+2,8,30,15,0.6,0.625
+3,12,30,15,0.6666666666666666,0.6875

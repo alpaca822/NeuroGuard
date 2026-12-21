@@ -1,0 +1,7 @@
+fold,method,threshold,calibration_observations,fit_observations,pca_components
+1,mahalanobis,9.250127417111424,9,21,
+1,pca,0.16366553969211037,9,21,3.0
+2,mahalanobis,33.78006273957054,9,21,
+2,pca,0.6702281579969395,9,21,4.0
+3,mahalanobis,12.866977217261693,9,21,
+3,pca,0.2484208332679118,9,21,4.0

@@ -1,0 +1,2 @@
+total_trials,accepted,abstained,baseline_accuracy,coverage,selective_accuracy,incorrect_accepted,incorrect_accepted_rate,correct_abstained,anomaly_flags,confidence_threshold
+45,19,26,0.6888888888888889,0.4222222222222222,0.8421052631578947,3,0.15789473684210525,15,5,0.7
