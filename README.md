@@ -1,3 +1,9 @@
+## Project Demo
+
+Watch the two-minute demonstration of NeuroGuard V1.
+
+[▶ Watch the NeuroGuard V1 Demo](https://drive.google.com/file/d/1aRftUbyRn0CbTJa5Vb5lbOnSoI9BODTo/view?usp=sharing)
+
 # NeuroGuard
 
 **An experimental reliability-monitoring framework for EEG-based motor-imagery classification.**
