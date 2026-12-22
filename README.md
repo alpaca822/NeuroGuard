@@ -8,7 +8,7 @@ NeuroGuard explores how a brain-computer interface (BCI) decoder can recognize p
 
 Explore the interactive NeuroGuard V1 application:
 
-[Launch NeuroGuard Dashboard](https://neuroguard-5ztalknacqegyjh7jwdwe.streamlit.app/)
+[Launch NeuroGuard Dashboard](https://neuroguard-5ztalknacqegyjhp7jwdwe.streamlit.app/)
 
 ## Project Demo
 
