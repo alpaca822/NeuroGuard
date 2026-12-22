@@ -4,9 +4,17 @@
 
 NeuroGuard explores how a brain-computer interface (BCI) decoder can recognize potentially unreliable predictions and selectively withhold simulated commands.
 
-## 🎥 Project Demo
+## Live Dashboard
 
-[▶ Watch the 2-minute NeuroGuard V1 Demo](https://drive.google.com/file/d/1aRftUbyRn0CbTJa5Vb5lbOnSoI9BODTo/view?usp=sharing)
+Explore the interactive NeuroGuard V1 application:
+
+[Launch NeuroGuard Dashboard](https://neuroguard-5ztalknacqegyjh7jwdwe.streamlit.app/)
+
+## Project Demo
+
+Watch the two-minute demonstration of NeuroGuard V1:
+
+[Watch the NeuroGuard V1 Demo](https://drive.google.com/file/d/1aRftUbyRn0CbTJa5Vb5lbOnSoI9BODTo/view?usp=sharing)
 
 ## The Idea
 
